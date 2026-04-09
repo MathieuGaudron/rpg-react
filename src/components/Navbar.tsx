@@ -38,6 +38,12 @@ function Navbar() {
             ⚔️ Combat {activeQuest && <span className="nav-badge">!</span>}
           </NavLink>
         </li>
+        <li>
+          <NavLink to="/leaderboard" className={({ isActive }) => isActive ? 'active' : ''}>
+            🏆 Classement
+          </NavLink>
+        </li>
+
       </ul>
     </nav>
   );

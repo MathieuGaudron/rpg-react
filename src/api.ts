@@ -11,7 +11,7 @@ async function fetchJson<T>(url: string, options?: RequestInit): Promise<T> {
 
 export const heroApi = {
     getAll: () => fetchJson<Hero[]>(`${BASE_URL}/heroes`),
-    getOne: (id: number) => fetchJson<Hero>(`$BASE_URL/heroes/${id}`),
+    getOne: (id: number) => fetchJson<Hero>(`${BASE_URL}/heroes/${id}`),
     create: (hero: Omit<Hero, 'id'>) => fetchJson<Hero>(`${BASE_URL}/heroes`, {
         method: 'POST',
         headers: { 'Content-Type': "application/json" },
